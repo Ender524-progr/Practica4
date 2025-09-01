@@ -1,0 +1,38 @@
+*
+{
+    
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body
+{
+    background-color: rgb(241, 252, 180);
+}
+
+table
+{
+    width: 100%;
+    text-align: center;
+}
+
+table table
+{    
+    width: 70%;
+    margin: auto;
+}
+
+img
+{
+   border-radius: 10px;
+}
+
+.footer
+{
+    background-color: #888888;
+}
+
+td
+{
+        border-radius: 10px;
+}
